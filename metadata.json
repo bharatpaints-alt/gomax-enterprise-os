@@ -1,0 +1,6 @@
+{
+  "name": "GoMaxOS",
+  "description": "GoMaxOS powered by FK - Next-generation Role-Based Business Operating System for premium tile adhesives, wall putty, grout, and paints, featuring advanced scheme calculators, real-time collection vaults, GPS field guides, and custom AI agents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
